@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StartExercise">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="start exercise"
+        android:textSize="30sp"
+        android:textAlignment="center"
+        android:textColor="#E91E63"
+        android:layout_marginTop="30dp"
+
+        />
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:src="@drawable/fit"
+        android:layout_margin="30dp"
+        android:scaleType="centerCrop"
+
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:layout_margin="20dp"
+        android:text="this is a weekly goal plan.very efficient.
+its a simple guide to help you know what next.its a daily progress goal
+its like a journal.its very interesting "
+
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:backgroundTint="#E91E63"
+        android:text="keep fit"
+        android:fontFamily="sans-serif-condensed-light"
+        android:textSize="20sp"
+        android:id="@+id/check"
+        />
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>
